@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Luma Island 冒険日記</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+    <header>
+        <h1>🏝️ Luma Island Life</h1>
+        <p>スローライフも、冒険も。僕のお気に入り紹介！</p>
+    </header>
+
+    <main>
+        <div class="main-visual"> 
+            <img src="images/luma header.jpg" alt="Luma Islandの画像" class="fade-in-image">
+        </div>
+        
+        <section id="intro">
+            <h2>このゲームの魅力</h2>
+            <p>物語に縛られることなく依頼をこなせるところ！</p>
+        </section>
+        
+        <section id="professions">
+            <h2>お気に入りの職業紹介(professions) </h2>
+
+            <div class="card-container">
+                <div class="card" onclick="showHint('料理人')">
+                    <img src="images/luma shef.jpg" alt="料理人">
+                    <h3>料理人</h3>
+                    <p>自分で育てた作物を材料にして料理の道を究めよう！</p>
+                </div>
+                
+                <div class="card" onclick="showHint('醸造家')">
+                    <img src="images/luma jouzouka.jpg" alt="醸造家">
+                    <h3>醸造家</h3>
+                    <p>自分で育てた作物を材料にして醸造の道を究めよう！</p>
+                </div>
+
+                <div class="card" onclick="showHint('漁師')">
+                    <img src="images/luma fishman.jpg" alt="漁師">
+                    <h3>漁師</h3>
+                    <p>魚を釣って釣りの道を究めよう！</p>
+                </div>
+
+                <div id="hintArea" class="hidden"></div>
+            </div>
+        </section>
+
+        
+
+        <button id="moveButton">島の天気をチェック！</button>
+        <div id="messageArea"></div>
+    </main>
+
+    <script src="script.js"></script>
+    <footer>
+        <p>© 2026 from-naru - このサイトで使用している画像等の著作権は権利所有者に帰属します。</p>
+    </footer>
+</body>
+</html>

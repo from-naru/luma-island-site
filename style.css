@@ -1,0 +1,113 @@
+/* 全体の設定 */
+body {
+    background-color: #fdf5e6;
+    color: #5d4037;
+    font-family: 'Helvetica Neue', Arial, sans-serif;
+    text-align: center;
+    line-height: 1.6;
+}
+
+header {
+    background-color: #a2d5ab;
+    padding: 2rem;
+    color: white;
+}
+
+/*ボタン*/
+button {
+    background-color: #ffb74d;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 20px;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s; /*動きを滑らかに*/
+}
+
+/*マウスを乗せた時の動き*/
+button:hover {
+    background-color: #ffa726;
+    transform: scale(1.1); /*若干大きくする*/
+}
+
+button:active {
+    transform: scale(0.95); /*ボタンを押したときの動きを追加*/
+}
+
+.main-visual img {
+    max-width: 80%; /*画面からはみ出さないぐらい*/
+    height: auto;
+    border-radius: 20px; /*角は丸い感じ*/
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1); /*軽い影で立体感を*/
+    margin: 20px 0;
+}
+
+/*アニメーション*/
+.fade-in-image {
+    animation: fadeInUp 1.5s ease-out;
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px); /*下から*/
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0); /*定位置へ戻る*/
+    }
+}
+
+/*カードの親要素*/
+.card-container {
+    display: flex; /*横並び*/
+    justify-content: center; /*中央寄せ*/
+    gap: 20px; /*カード同士の隙間を作る*/
+    flex-wrap: wrap; /*画面が狭くなったら自動で折り返す*/
+    padding: 20px;
+}
+
+/*個別のカードデザイン*/
+.card {
+    background: white;
+    border: 2px solid #a2d5ab;
+    border-radius: 15px;
+    width: 250px; /*カードの横幅*/
+    padding: 15px;
+    transition: 0.3s; /*動きに滑らかさを追加*/
+}
+
+/*画像のサイズ調整*/
+.card img {
+    width: 100px;
+    height: 100px;
+    object-fit: contain; /*画像を枠内に収める*/
+}
+
+/*カードにカーソルを乗せた際の動き*/
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    background-color: #fff9e6;
+}
+
+#hintArea {
+    margin: 30px auto;
+    padding: 15px;
+    width: 60%;
+    background-color: #fff9e6;
+    border-left: 5px solid #ffb74d;
+    border-radius: 5px;
+    display: none; /*隠しておく*/
+    animation: slideIn 0.5s ease-out; /*出るときの動き*/
+}
+
+@keyframes slideIn {
+    from { opacity: 0; transform: translateX(-20px); }
+    to { opacity: 1; transform: translateX(0); }
+}
+
+section {
+    margin-bottom: 50px;
+}
